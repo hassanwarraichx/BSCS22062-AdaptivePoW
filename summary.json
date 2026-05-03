@@ -1,0 +1,16 @@
+{
+  "total_blocks": 60,
+  "simulation_duration_s": 19441351043265.71,
+  "block_counts": {
+    "MinerA": 26,
+    "MinerB": 14,
+    "MinerC": 20
+  },
+  "gini_coefficient": 0.1333,
+  "collision_rate": 0.0,
+  "variance_per_miner": {
+    "MinerA": 1.7364068247529002e+24,
+    "MinerB": 1.390156677206001e+24,
+    "MinerC": 1.8744973912161042e+24
+  }
+}
