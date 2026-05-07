@@ -1,0 +1,15 @@
+{
+  "protocol": "AdaptivePOW+SelfishMining",
+  "total_blocks": 500,
+  "block_counts": {
+    "MinerA": 500,
+    "MinerB": 500,
+    "MinerC": 500,
+    "EvilD": 500
+  },
+  "gini_coefficient": 0.0,
+  "adversary_blocks": 134,
+  "adversary_anomalies": 3,
+  "honest_anomalies": 6,
+  "detection_rate": 0.0224
+}

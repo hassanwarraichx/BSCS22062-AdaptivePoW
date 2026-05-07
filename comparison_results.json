@@ -1,0 +1,44 @@
+{
+  "AdaptivePOW": {
+    "protocol": "AdaptivePOW",
+    "total_blocks": 500,
+    "blocks_validated": 500,
+    "block_counts": {
+      "MinerA": 500,
+      "MinerB": 500,
+      "MinerC": 500
+    },
+    "gini_coefficient": 0.0,
+    "collision_rate": 0.0,
+    "block_interval_variance": 1.9817527631237227e+24,
+    "vrf_prove_ms": 0.0795,
+    "vrf_verify_ms": 0.1039
+  },
+  "ClassicalPoW": {
+    "protocol": "ClassicalPoW",
+    "total_blocks": 500,
+    "block_counts": {
+      "MinerA": 500,
+      "MinerB": 500,
+      "MinerC": 500
+    },
+    "gini_coefficient": 0.0,
+    "collision_rate": 1.0,
+    "block_interval_variance": 1.053087394108592e+24
+  },
+  "SelfishMining": {
+    "protocol": "AdaptivePOW+SelfishMining",
+    "total_blocks": 500,
+    "block_counts": {
+      "MinerA": 500,
+      "MinerB": 500,
+      "MinerC": 500,
+      "EvilD": 500
+    },
+    "gini_coefficient": 0.0,
+    "adversary_blocks": 134,
+    "adversary_anomalies": 3,
+    "honest_anomalies": 6,
+    "detection_rate": 0.0224
+  }
+}

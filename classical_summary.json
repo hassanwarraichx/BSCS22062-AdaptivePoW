@@ -1,0 +1,12 @@
+{
+  "protocol": "ClassicalPoW",
+  "total_blocks": 500,
+  "block_counts": {
+    "MinerA": 500,
+    "MinerB": 500,
+    "MinerC": 500
+  },
+  "gini_coefficient": 0.0,
+  "collision_rate": 1.0,
+  "block_interval_variance": 1.053087394108592e+24
+}
